@@ -1,0 +1,9 @@
+[submodule "keyora-api"]
+	path = keyora-api
+	url = https://github.com/isaacisvaldo/keyora-api.git
+[submodule "keyora-cli"]
+	path = keyora-cli
+	url = https://github.com/isaacisvaldo/keyora-cli.git
+[submodule "keyora-web"]
+	path = keyora-web
+	url = https://github.com/isaacisvaldo/screenshot-perfect.git
